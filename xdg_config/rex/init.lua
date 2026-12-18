@@ -3,10 +3,17 @@ rex.bind("ctrl+a>c", "client.tab.new")
 rex.bind("ctrl+a>z", "pane.zoom")
 rex.bind("ctrl+a>t", "client.toolbar.reveal")
 
-rex.bind("ctrl+h", "pane.focus.left")
-rex.bind("ctrl+j", "pane.focus.down")
-rex.bind("ctrl+k", "pane.focus.up")
-rex.bind("ctrl+l", "pane.focus.right")
+-- Rex-neovim navigational bindings
+local data = os.getenv('XDG_DATA_HOME') or (os.getenv('HOME') .. '/.local/share')
+-- if using pack
+local plugin = data .. '/nvim/site/pack/core/opt/rex-navigator.nvim'
+
+local ok, err = pcall(function()
+  dofile(plugin .. '/rex/navigator.lua').setup()
+end)
+if not ok then
+  rex.log('warn', 'rex-navigator not loaded: ' .. tostring(err))
+end
 
 rex.bind("ctrl+a>shift+\\", "pane.split.right")
 rex.bind("ctrl+a>-", "pane.split.down")

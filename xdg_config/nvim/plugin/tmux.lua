@@ -1,8 +1,9 @@
-require("beaver.lazyload").on_vim_enter(function()
-  vim.pack.add({
-    { src = "https://github.com/tmux-plugins/vim-tmux-focus-events" },
-  }, { confirm = false })
-end)
+if vim.env.REX_BLOCK and vim.env.REX_BLOCK ~= "" then
+  require("beaver.lazyload").on_vim_enter(function()
+    vim.pack.add({ 'https://github.com/baggiponte/rex-navigator.nvim' })
+    require('rex-navigator').setup()
+  end)
+end
 
 if vim.env.TMUX ~= nil then
   require("beaver.lazyload").on_vim_enter(function()

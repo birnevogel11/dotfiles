@@ -239,6 +239,10 @@
       "rev": "d67113f11384c0dad96fced2f7b91f1fc811e97f",
       "src": "https://github.com/MeanderingProgrammer/render-markdown.nvim"
     },
+    "rex-navigator.nvim": {
+      "rev": "f119e181a27030efda5a167e46fb58de4201ccbe",
+      "src": "https://github.com/baggiponte/rex-navigator.nvim"
+    },
     "sidekick.nvim": {
       "rev": "208e1c5b8170c01fd1d07df0139322a76479b235",
       "src": "https://github.com/folke/sidekick.nvim"
