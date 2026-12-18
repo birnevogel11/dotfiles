@@ -18,7 +18,7 @@ end
 rex.bind("ctrl+a>shift+\\", "pane.split.right")
 rex.bind("ctrl+a>-", "pane.split.down")
 
-rex.bind("ctrl+a>,", "pane.copy_mode.enter")
+rex.bind("ctrl+a>[", "pane.copy_mode.enter")
 
 rex.action({
   name = "sesh_pick",
