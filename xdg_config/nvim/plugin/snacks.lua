@@ -289,12 +289,12 @@ end
         }
       }
     },
-    -- bigfile = {},
+    bigfile = {},
     -- gitbrowse = {},
     notifier = {
       border = true,
     },
-    -- image = {},
+    image = {},
   })
 
   -- Resume
