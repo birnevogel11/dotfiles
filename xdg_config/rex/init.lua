@@ -8,8 +8,8 @@ rex.bind("ctrl+j", "pane.focus.down")
 rex.bind("ctrl+k", "pane.focus.up")
 rex.bind("ctrl+l", "pane.focus.right")
 
--- rex.bind("ctrl+a>v", "pane.split.right")
--- rex.bind("ctrl+a>s", "pane.split.down")
+rex.bind("ctrl+a>v", "pane.split.right")
+rex.bind("ctrl+a>s", "pane.split.down")
 
 rex.action({
   name = "sesh_pick",
@@ -31,8 +31,7 @@ rex.action({
     end
   end,
 })
-rex.bind("ctrl+a>shift+s", "sesh_pick")
-rex.bind("ctrl+a>w", "sesh_pick")
+rex.bind("ctrl+a>t", "sesh_pick")
 
 rex.bind("shift+left", "client.tab.previous")
 rex.bind("shift+right", "client.tab.next")
