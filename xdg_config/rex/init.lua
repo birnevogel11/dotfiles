@@ -37,7 +37,8 @@ rex.action({
     end
   end,
 })
-rex.bind("ctrl+a>t", "sesh_pick")
+-- rex.bind("ctrl+a>t", "sesh_pick")
+rex.bind("cmd+o", "sesh_pick")
 
 rex.bind("shift+left", "client.tab.previous")
 rex.bind("shift+right", "client.tab.next")
