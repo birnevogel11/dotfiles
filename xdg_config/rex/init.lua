@@ -11,6 +11,8 @@ rex.bind("ctrl+l", "pane.focus.right")
 rex.bind("ctrl+a>v", "pane.split.right")
 rex.bind("ctrl+a>s", "pane.split.down")
 
+local sesh = (os.getenv("HOME") or "") .. "/.local/share/mise/shims/sesh"
+
 rex.action({
   name = "sesh_pick",
   title = "Sesh Picker",
@@ -22,7 +24,7 @@ rex.action({
       layout = rex.layout.block({
         flavor = "com.superlogical.terminal.shell",
         options = {
-          command = { "/usr/bin/env", "SESH_REX_CLIENT=" .. (ctx.client_id or ""), "sesh", "picker" },
+          command = { "/usr/bin/env", "SESH_REX_CLIENT=" .. (ctx.client_id or ""), sesh, "picker" },
         },
       }),
     })
