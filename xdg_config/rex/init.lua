@@ -8,14 +8,42 @@ rex.bind("ctrl+j", "pane.focus.down")
 rex.bind("ctrl+k", "pane.focus.up")
 rex.bind("ctrl+l", "pane.focus.right")
 
-rex.bind("ctrl+a>v", "pane.split.right")
-rex.bind("ctrl+a>s", "pane.split.down")
+-- rex.bind("ctrl+a>v", "pane.split.right")
+-- rex.bind("ctrl+a>s", "pane.split.down")
+
+rex.action({
+  name = "sesh_pick",
+  title = "Sesh Picker",
+  category = "Sessions",
+  run = function(ctx)
+    local result, err = rex.session.new_layer({
+      bounds = { 0.1, 0.1, 0.8, 0.8 },
+      focus = true,
+      layout = rex.layout.block({
+        flavor = "com.superlogical.terminal.shell",
+        options = {
+          command = { "/usr/bin/env", "SESH_REX_CLIENT=" .. (ctx.client_id or ""), "sesh", "picker" },
+        },
+      }),
+    })
+    if not result then
+      error(err, 0)
+    end
+  end,
+})
+rex.bind("ctrl+a>shift+s", "sesh_pick")
+rex.bind("ctrl+a>w", "sesh_pick")
 
 rex.bind("shift+left", "client.tab.previous")
 rex.bind("shift+right", "client.tab.next")
 
 rex.bind("ctrl+a>r", "client.tab.rename")
 
-rex.bind("ctrl+a>shift+'", "session.switch")
+rex.bind("locked/ctrl+g", "client.mode.exit_all")
+rex.bind("ctrl+a>ctrl+q", "client.mode.exit_all")
 
 
+-- Ctrl+A is the normal-mode prefix; keep the existing modal bindings below.
+for index = 1, 9 do
+  rex.bind("ctrl+a>" .. index, "client.tab.goto", { index = index })
+end
