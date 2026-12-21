@@ -289,7 +289,7 @@ end
         }
       }
     },
-    bigfile = {},
+    -- bigfile = {},
     -- gitbrowse = {},
     notifier = {
       border = true,
