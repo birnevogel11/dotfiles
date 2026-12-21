@@ -12,6 +12,9 @@ rex.bind("shift+left", "client.tab.previous")
 rex.bind("shift+right", "client.tab.next")
 rex.bind("ctrl+a>,", "client.tab.rename")
 
+rex.bind("ctrl+shift+left", "client.tab.move.backward")
+rex.bind("ctrl+shift+right", "client.tab.move.forward")
+
 local window_selection_binding = function()
   -- Ctrl+A is the normal-mode prefix; keep the existing modal bindings below.
   for index = 1, 9 do
