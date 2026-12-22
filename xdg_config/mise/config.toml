@@ -1,5 +1,6 @@
 [settings]
 experimental = true
+minimum_release_age_excludes = ["github:earendil-works/pi"]
 
 [tools]
 
