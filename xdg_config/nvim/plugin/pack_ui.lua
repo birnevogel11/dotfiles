@@ -678,7 +678,7 @@ require("beaver.lazyload").on_vim_enter(function()
     -- Update all
     vim.keymap.set("n", "U", function()
       close()
-      vim.pack.update()
+      vim.pack.update(nil, { force = true })
     end, opts)
 
     -- Update plugin under cursor
@@ -686,7 +686,7 @@ require("beaver.lazyload").on_vim_enter(function()
       local name = plugin_at_cursor()
       if name then
         close()
-        vim.pack.update({ name })
+        vim.pack.update({ name }, { force = true })
       end
     end, opts)
 

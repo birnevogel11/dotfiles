@@ -7,7 +7,7 @@ require("beaver.lazyload").on_vim_enter(function()
   require("octo").setup({
     file_panel = {
       size = 20,
-      use_icons = true,
+      icons = true,
     },
     picker = "snacks",
     mappings = {
