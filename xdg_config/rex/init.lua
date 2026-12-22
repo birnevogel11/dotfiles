@@ -8,6 +8,8 @@ rex.bind("ctrl+a>-", "pane.split.down")
 
 rex.bind("ctrl+a>[", "pane.copy_mode.enter")
 
+rex.bind("ctrl+a>space", "pane.balance")
+
 rex.bind("shift+left", "client.tab.previous")
 rex.bind("shift+right", "client.tab.next")
 rex.bind("ctrl+a>,", "client.tab.rename")
