@@ -1,12 +1,13 @@
 if vim.env.NVIM_DISABLE_COPILOT == nil then
   require("beaver.lazyload").on_vim_enter(function()
     vim.pack.add({
-      { src = "https://github.com/folke/sidekick.nvim" },
+      -- { src = "https://github.com/folke/sidekick.nvim" },
+      { src = "https://github.com/birnevogel11/sidekick.nvim", version = "rex" },
     }, { confirm = false })
 
     require("sidekick").setup({
       nes = { enabled = true },
-      mux = { enabled = true },
+      mux = { enabled = true, backend = "rex" },
     })
 
     local cli = require("sidekick.cli")

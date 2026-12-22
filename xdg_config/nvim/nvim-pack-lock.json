@@ -244,8 +244,9 @@
       "src": "https://github.com/baggiponte/rex-navigator.nvim"
     },
     "sidekick.nvim": {
-      "rev": "208e1c5b8170c01fd1d07df0139322a76479b235",
-      "src": "https://github.com/folke/sidekick.nvim"
+      "rev": "714fbf19320af1cffde73e976a22a2ae4d20521d",
+      "src": "https://github.com/birnevogel11/sidekick.nvim",
+      "version": "'rex'"
     },
     "snacks.nvim": {
       "rev": "ad9ede6a9cddf16cedbd31b8932d6dcdee9b716e",
